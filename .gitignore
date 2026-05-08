@@ -1,0 +1,46 @@
+```gitignore
+# Node modules
+node_modules/
+
+# Zip files
+*.zip
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Output files
+output.json
+payload.json
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# LocalStack data
+localstack/
+
+# Docker
+docker-compose.override.yml
+
+# npm
+package-lock.json
+
+# Coverage
+coverage/
+
+# Temporary files
+tmp/
+temp/
+```
